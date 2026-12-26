@@ -1,8 +1,6 @@
 # AES-256 in C
 
-AES-256 encryption written from scratch in C. No crypto libraries for the cipher itself, just the steps from the spec in one file.
-
-I built this to understand how AES works, so it's for learning. Please don't protect real data with it.
+AES-256 encryption written from scratch in C.
 
 ## What it does
 
@@ -14,7 +12,6 @@ Encrypts a single 16-byte block with a 256-bit key:
 - **MixColumns:** mixes each column using multiplication in GF(2^8)
 - **AddRoundKey:** XORs in the round key
 
-There are 14 rounds, and the last one skips MixColumns.
 
 ## Running it
 
